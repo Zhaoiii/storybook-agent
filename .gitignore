@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
+.pytest_cache/
+
+# Node
+node_modules/
+dist/
+*.tsbuildinfo
+
+# Env
+.env
+.env.local
+
+# Generated artifacts
+backend/generated/
+*.pdf
+
+# Editor / OS
+.DS_Store
+.idea
+.vscode
